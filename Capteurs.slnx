@@ -1,0 +1,5 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Capteurs.Domaine/Capteurs.Domaine.csproj" />
+  </Folder>
+</Solution>
